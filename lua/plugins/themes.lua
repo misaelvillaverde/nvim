@@ -18,6 +18,18 @@ return {
     end,
   },
   {
+    'Aejkatappaja/cendre',
+    lazy = false,
+    priority = 1000,
+    config = function()
+      require('cendre').setup({
+        background = 'hard',
+        italic_virtual_text = false,
+      })
+      -- vim.cmd.colorscheme 'cendre'
+    end,
+  },
+  {
     "zenbones-theme/zenbones.nvim",
     dependencies = "rktjmp/lush.nvim",
     lazy = false,
@@ -31,7 +43,7 @@ return {
       vim.g.forestbones = bones_config
       vim.g.zenbones = bones_config
       vim.g.vimbones = bones_config
-      vim.cmd.colorscheme('duckbones')
+      -- vim.cmd.colorscheme('duckbones')
       -- vim.cmd [[ set background=dark ]]
     end
   },
@@ -42,8 +54,8 @@ return {
       require('rose-pine').setup({
         styles = { italic = false }
       })
-      vim.cmd [[ set bg=dark ]]
-      vim.cmd.colorscheme 'rose-pine-dawn'
+      -- vim.cmd [[ set bg=dark ]]
+      -- vim.cmd.colorscheme 'rose-pine-dawn'
     end,
   },
   --
@@ -88,7 +100,7 @@ return {
     dependencies = 'rktjmp/lush.nvim',
     priority = 1000,
     config = function()
-      -- vim.cmd.colorscheme 'acme'
+      vim.cmd.colorscheme 'acme'
       -- vim.cmd [[ set background=light ]]
     end,
   },
